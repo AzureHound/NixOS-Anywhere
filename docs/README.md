@@ -5,7 +5,7 @@ run0 nix --experimental-features "nix-command flakes" run github:nix-community/d
 ```
 
 ```sh
-run0 nixos-install --flake .#Legion
+run0 nixos-install --flake .#Notebook
 ```
 
 **fileSystems = { };**
@@ -19,10 +19,10 @@ run0 rm -rf /mnt/nix/var/nix/profiles/per-user/root/channels
 
 ```sh
 cd ~/Developer/NixOS-Anywhere
-git checkout Legion
+git checkout Notebook
 
 nix run github:nix-community/nixos-anywhere -- \
-  --flake ".#Legion" \
+  --flake ".#Notebook" \
   --build-on remote \
   root@10.10.0.4
 ```

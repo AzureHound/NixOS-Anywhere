@@ -1,5 +1,5 @@
 {
-  description = "Legion Init flake";
+  description = "Notebook Init flake";
 
   inputs = {
     nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.xz";
@@ -14,7 +14,7 @@
     { nixpkgs, disko, ... }@inputs:
 
     {
-      nixosConfigurations.Legion = nixpkgs.lib.nixosSystem {
+      nixosConfigurations.Notebook = nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
         specialArgs = {
           inherit inputs;
@@ -32,7 +32,7 @@
             };
 
             networking = {
-              hostName = "Legion";
+              hostName = "Notebook";
               networkmanager.enable = true;
             };
 
