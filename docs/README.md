@@ -19,7 +19,7 @@ run0 rm -rf /mnt/nix/var/nix/profiles/per-user/root/channels
 
 ```sh
 cd ~/Developer/NixOS-Anywhere
-git checkout Notebook
+git switch Notebook
 
 nix run github:nix-community/nixos-anywhere -- \
   --flake ".#Notebook" \
